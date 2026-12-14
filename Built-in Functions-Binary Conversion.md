@@ -18,3 +18,4 @@ print(f'The binary value of a is {bin(a)}')
 <img width="345" height="25" alt="image" src="https://github.com/user-attachments/assets/03bb3b31-f1e9-4d49-a2fd-a37465edd420" />
 
 ## Result
+Successfully wrote a Python program to convert the number **16** into its **binary representation** using built-in Python functions.
