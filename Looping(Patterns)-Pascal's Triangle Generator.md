@@ -27,9 +27,19 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 ---
 
 ## 🧪 Program
-Add Code Here
+```
+import math
+a=int(input('Enter no of rows: '))
+for i in range(a):
+    print(" " * (a-1-i),end='')
 
+    for k in range(i+1):
+        val=math.factorial(i)//(math.factorial(k)*math.factorial(i-k))
+        print(val,end=' ')
+    print()
+```
 ## Sample Output
+<img width="207" height="105" alt="image" src="https://github.com/user-attachments/assets/4e792e55-ef90-42c6-b120-fe3071bda9d4" />
 
 ## Result
-
+Successfully wrote a Python program that generates **Pascal's Triangle** using numbers. The number of rows is accepted from the user.
